@@ -14,7 +14,7 @@ Hệ thống gợi ý khóa học theo ba bước: (1) lọc bằng ràng buộc
 
 - Bộ dữ liệu: *Student Course Recommendation Dataset* (Kaggle, tác giả Dharmik)
   https://www.kaggle.com/dharmik9999/student-course-recommendation-dataset
-- Tệp sử dụng: `Course_Recommendation_System_for_Students.csv` (5 000 bản ghi, 31 cột).
+- Tệp sử dụng: `Course_Recommendation_System_for_Students.csv` (5 000 bản ghi, 31 cột), đã có sẵn trong kho mã, cùng thư mục với notebook. Có thể tải lại từ trang Kaggle ở trên nếu cần.
 - Dữ liệu không được chỉnh sửa; xem báo cáo (Mục 3) về các kiểm định chất lượng nhãn.
 
 ## Cách chạy
@@ -22,7 +22,7 @@ Hệ thống gợi ý khóa học theo ba bước: (1) lọc bằng ràng buộc
 **Cách 1 – Google Colab (khuyến nghị)**
 
 1. Mở notebook `BT_lon_HKN.ipynb` bằng nút "Open in Colab" hoặc liên kết Colab trong báo cáo.
-2. Tải tệp CSV từ trang Kaggle ở trên, rồi tải lên phiên làm việc Colab (hoặc đặt cùng thư mục với notebook).
+2. Tệp CSV đã có sẵn trong kho mã, cùng thư mục với notebook. Nếu Colab báo không tìm thấy tệp, tải CSV từ trang Kaggle ở trên rồi tải lên phiên làm việc Colab.
 3. Chọn **Runtime → Run all**.
 
 **Cách 2 – Chạy cục bộ**
